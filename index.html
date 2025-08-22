@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>VT-TravelTales — Dream Destinations</title>
+  <link rel="icon" type="image/x-icon" href="img/logo.jpg">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+  <!-- Main CSS file -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="site">
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+      <a class="logo" href="#home">VT-TravelTales</a>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#destinations">Destinations</a></li>
+        <li><a href="#why-us">Why Us</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+
+    <main class="page">
+      <!-- HERO SECTION -->
+      <header id="home" class="section hero">
+        <div class="hero-inner fade-in">
+          <h1 class="brand">VT-TravelTales</h1>
+          <p class="tagline">Luxury escapes crafted for your story.</p>
+          <a class="btn" href="#destinations">Explore Destinations</a>
+        </div>
+        <!-- Decorative glowing background -->
+        <div class="hero-glow" aria-hidden="true"></div>
+      </header>
+
+      <!-- DESTINATIONS SECTION -->
+      <section id="destinations" class="section">
+        <h2>Top Destinations</h2>
+
+        <div class="grid cards">
+          <!-- Destination Card 1 -->
+          <article class="card slide-in">
+            <div class="card-inner">
+              <!-- FRONT SIDE -->
+              <div class="card-face card-front" style="--img:url('img/d1.jpeg')">
+                <h3>Bali, Indonesia</h3>
+              </div>
+              <!-- BACK SIDE -->
+              <div class="card-face card-back">
+                <h3>Bali, Indonesia</h3>
+                <p>Emerald rice terraces, serene temples, sunrise beaches. Perfect for wellness & adventure.</p>
+                <a class="chip" href="#contact">Plan trip</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Destination Card 2 -->
+          <article class="card slide-in" style="--delay: .15s">
+            <div class="card-inner">
+              <div class="card-face card-front" style="--img:url('img/d2.jpeg')">
+                <h3>Paris, France</h3>
+              </div>
+              <div class="card-face card-back">
+                <h3>Paris, France</h3>
+                <p>Cafés, couture, and culture. Sunset Seine cruises & Louvre night tours curated for you.</p>
+                <a class="chip" href="#contact">Plan trip</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Destination Card 3 -->
+          <article class="card slide-in" style="--delay: .3s">
+            <div class="card-inner">
+              <div class="card-face card-front" style="--img:url('img/d3.jpeg')">
+                <h3>Tokyo, Japan</h3>
+              </div>
+              <div class="card-face card-back">
+                <h3>Tokyo, Japan</h3>
+                <p>Neon nights & quiet shrines. Michelin ramen trails and hidden Ghibli corners.</p>
+                <a class="chip" href="#contact">Plan trip</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Destination Card 4 -->
+          <article class="card slide-in" style="--delay: .45s">
+            <div class="card-inner">
+              <div class="card-face card-front" style="--img:url('img/d4.jpeg')">
+                <h3>Santorini, Greece</h3>
+              </div>
+              <div class="card-face card-back">
+                <h3>Santorini, Greece</h3>
+                <p>Cliffside sunsets, whitewashed lanes, private caldera cruises & vineyard tastings.</p>
+                <a class="chip" href="#contact">Plan trip</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- WHY US SECTION -->
+      <section id="why-us" class="section">
+        <h2>Why Travel with Us</h2>
+        <div class="grid features">
+          <!-- Feature 1 -->
+          <div class="feature pop-in">
+            <h3>Tailored Luxury</h3>
+            <p>Every itinerary handcrafted—boutique stays, private guides, seamless transfers.</p>
+          </div>
+          <!-- Feature 2 -->
+          <div class="feature pop-in" style="--delay:.15s">
+            <h3>Hassle-Free</h3>
+            <p>All confirmations in one place, flexible reschedules, and transparent pricing.</p>
+          </div>
+          <!-- Feature 3 -->
+          <div class="feature pop-in" style="--delay:.3s">
+            <h3>24×7 Concierge</h3>
+            <p>Real humans (hi 👋) on chat/voice to handle surprises, upgrades, and hidden gems.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- GALLERY SECTION -->
+      <section id="gallery" class="section">
+        <h2>Gallery</h2>
+        <div class="grid gallery">
+          <!-- Each figure contains an image + caption -->
+          <figure class="zoom-in">
+            <img src="img/g1.jpeg" alt="Ocean cliff view">
+            <figcaption>Ocean Cliffs</figcaption>
+          </figure>
+          <figure class="zoom-in" style="--delay:.1s">
+            <img src="img/g2.jpeg" alt="City skyline at dusk">
+            <figcaption>City Dusk</figcaption>
+          </figure>
+          <figure class="zoom-in" style="--delay:.2s">
+            <img src="img/g3.jpeg" alt="Forest trail">
+            <figcaption>Forest Trails</figcaption>
+          </figure>
+          <figure class="zoom-in" style="--delay:.3s">
+            <img src="img/g4.jpeg" alt="Desert sunrise">
+            <figcaption>Desert Sunrise</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <!-- CONTACT SECTION -->
+      <section id="contact" class="section contact">
+        <h2>Contact Us</h2>
+        <!-- Simple form (demo only, no JS) -->
+        <form class="form">
+          <div class="row">
+            <input type="text" placeholder="Your Name" required aria-label="Your Name" />
+            <input type="email" placeholder="Email Address" required aria-label="Email Address" />
+          </div>
+          <textarea rows="5" placeholder="Tell us about your dream trip…" required aria-label="Message"></textarea>
+          <button type="submit" class="btn">Send Enquiry</button>
+        </form>
+        <p class="tiny"></p>
+      </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <p>Made with ❤️ from VT © 2025 TravelTales</p>
+      <div class="socials">
+        <!-- Social / quick links -->
+        <a href="#home" aria-label="Back to top">↑</a>
+        <a href="#" aria-label="Website">🌐</a>
+        <a href="#" aria-label="Instagram">📸</a>
+        <a href="#" aria-label="Facebook">📘</a>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>
